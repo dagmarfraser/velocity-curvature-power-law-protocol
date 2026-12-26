@@ -216,7 +216,7 @@ end
 end
 
 function dx_dt = lagrange5PointDiff(x, dt)
-% Lagrange 5-point differentiation: f'(x₀) = [-f(x₋₂) + 8f(x₋₁) - 8f(x₁) + f(x₂)] / (12h)
+% Lagrange 5-point differentiation: f'(x₀) = [f(x₋₂) - 8f(x₋₁) + 8f(x₁) - f(x₂)] / (12h)
 
 dx_dt = zeros(size(x));
 
@@ -226,7 +226,7 @@ dx_dt(2) = (x(3) - x(1)) / (2*dt);                      % 3-point central
 
 % Central 5-point formula for interior points
 for i = 3:length(x)-2
-    dx_dt(i) = (-x(i-2) + 8*x(i-1) - 8*x(i+1) + x(i+2)) / (12*dt);
+    dx_dt(i) = (x(i-2) - 8*x(i-1) + 8*x(i+1) - x(i+2)) / (12*dt);
 end
 
 % Edge cases
