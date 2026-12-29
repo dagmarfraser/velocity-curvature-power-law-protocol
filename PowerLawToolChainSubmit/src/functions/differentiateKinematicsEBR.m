@@ -113,6 +113,12 @@ switch filterType
 
     case 5 % Lacquaniti et al. (1983) method
         % Double-sided exponential filter followed by Lagrange 5-point differentiation
+        %
+        % Lacquaniti et al. (1983, p. 118) give the filter type, the 50 Hz cut-off
+        % at 100 Hz sampling, and the 5-point formula. They do not say how the
+        % cut-off is defined, how the ends are treated, or how the second
+        % derivative is taken. Those are our choices, and with noisy data they
+        % affect beta.
         
         Fp = filterParams(2);
         alpha = 1 - exp(-2 * pi * Fp / fs);

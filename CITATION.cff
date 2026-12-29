@@ -11,8 +11,8 @@ authors:
   given-names: "Jennifer Louise" 
   orcid: "https://orcid.org/0000-0003-4916-8667"
 title: "Velocity-Curvature Power Law Protocol [MATLAB]"
-version: 1.0.1
+version: 1.0.2
 identifiers:
 doi: 10.5281/zenodo.17047462
-date-released: 2024-05-19
+date-released: 2026-12-29
 url: "https://github.com/dagmarfraser/velocity-curvature-power-law-protocol"
